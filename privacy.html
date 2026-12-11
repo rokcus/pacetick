@@ -12,7 +12,7 @@
 <header>
   <div class="lang">English · <a href="privacy-ko.html" hreflang="ko">한국어</a></div>
   <h1>PaceTick Privacy Policy</h1>
-  <p class="meta">Effective date: December 9, 2026</p>
+  <p class="meta">Effective date: December 11, 2026</p>
 </header>
 
 <p>This policy explains what data the PaceTick app for iPhone, Apple Watch and Android ("the app") handles, why, and the choices you have. PaceTick is a running metronome. It has no accounts, and you never need to sign in.</p>
@@ -20,6 +20,7 @@
 <div class="summary">
   <ul>
     <li>Your cadence (SPM), volume, sound, height, pace and unit settings stay on your devices. We never receive them.</li>
+    <li>On iPhone and Apple Watch, the step sensor shows your actual cadence while the metronome plays. No step history is kept; only each run's average cadence and how much of it was on the beat are sent as anonymous usage statistics.</li>
     <li>The Apple Watch app uses Apple Health only to run a workout session so the clicks keep playing when you lower your wrist. It does not read or save any health data.</li>
     <li>The app uses Google services to show ads (AdMob), measure how the app is used (Google Analytics for Firebase), report crashes (Firebase Crashlytics), and measure app performance (Firebase Performance Monitoring).</li>
     <li>Ads are personalized only if you allow it. You can say no to personalized ads and the app works the same.</li>
@@ -34,6 +35,9 @@
 <h3>Apple Health (Apple Watch only)</h3>
 <p>On Apple Watch, a third-party app can keep playing sound after you lower your wrist only while it runs a workout session. So the first time you start the metronome on the watch, it asks for permission to share workouts with Apple Health, and while the metronome plays it runs a running workout session. The app does not save that workout or any other data to Apple Health, does not read any health data such as heart rate, and does not send any health data anywhere. If you don't allow it, the metronome still works, but the watch may stop the clicks when you lower your wrist. You can change this any time in the Health app on your iPhone: tap your profile picture, then Apps under Privacy.</p>
 
+<h3>Step sensor (Motion &amp; Fitness, iPhone and Apple Watch)</h3>
+<p>While the metronome plays, the app reads your current cadence from the device's step sensor (Apple Core Motion) and shows it next to your target, so you can see whether you are running on the beat. The first time, iOS asks for Motion &amp; Fitness permission. The app does not keep a step count or a history of your steps; the readings are used on screen and then discarded. When the metronome stops, the app shows a summary of that run (time, average cadence, and the share of time you were within 3 steps per minute of the target), which is not saved. Two numbers from it, the average cadence and that share, are sent with the run's usage statistics (see section 2). If you don't allow the permission, the measured cadence is not shown, nothing is sent, and the metronome works the same. You can change it any time in iOS Settings &gt; Privacy &amp; Security &gt; Motion &amp; Fitness. The Android app does not use the step sensor.</p>
+
 <h2>2. Data collected by Google services in the app</h2>
 <p>The iPhone and Android apps include software from Google LLC (the Apple Watch app does not). When you use them with an internet connection, these services collect the data below and send it to Google's servers. The Apple Watch app sends a record of which controls you used and how long the metronome played to your iPhone through WatchConnectivity, and the iPhone app passes it on to Google Analytics for Firebase as usage events.</p>
 <div class="table-wrap">
@@ -47,7 +51,7 @@
     </tr>
     <tr>
       <td>Google Analytics for Firebase<br>(usage statistics)</td>
-      <td>App instance ID, app usage events (for example, app opens, screens used, which buttons and controls you use in the app and on Apple Watch, and actions run from Siri, Shortcuts, Control Center or Home Screen quick actions, with the cadence or preset involved, and how long each metronome session lasted), device model, OS version, language, approximate location (country/region, from IP address), advertising identifier (on iPhone, only if you allow tracking)</td>
+      <td>App instance ID, app usage events (for example, app opens, screens used, which buttons and controls you use in the app and on Apple Watch, and actions run from Siri, Shortcuts, Control Center or Home Screen quick actions, with the cadence or preset involved, how long each metronome session lasted, and, if you allow the step sensor on iPhone or Apple Watch, that session's average measured cadence and share of time on the target cadence), device model, OS version, language, approximate location (country/region, from IP address), advertising identifier (on iPhone, only if you allow tracking)</td>
       <td>Understand how the app is used so we can improve it</td>
     </tr>
     <tr>
