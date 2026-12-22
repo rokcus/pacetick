@@ -12,7 +12,7 @@
 <header>
   <div class="lang">English · <a href="privacy-ko.html" hreflang="ko">한국어</a></div>
   <h1>PaceTick Privacy Policy</h1>
-  <p class="meta">Effective date: December 14, 2026</p>
+  <p class="meta">Effective date: December 22, 2026</p>
 </header>
 
 <p>This policy explains what data the PaceTick app for iPhone, Apple Watch and Android ("the app") handles, why, and the choices you have. PaceTick is a running metronome. It has no accounts, and you never need to sign in.</p>
@@ -20,9 +20,9 @@
 <div class="summary">
   <ul>
     <li>Your cadence (SPM), volume, sound, height, pace and unit settings stay on your devices. We never receive them.</li>
-    <li>On iPhone and Apple Watch, the step sensor shows your actual cadence while the metronome plays. No step history is kept; only each run's average cadence and how much of it was on the beat are sent as anonymous usage statistics.</li>
+    <li>On iPhone, Apple Watch and Android, the step sensor shows your actual cadence while the metronome plays. No step history is kept; only each run's average cadence and how much of it was on the beat are sent as anonymous usage statistics.</li>
     <li>The Apple Watch app uses Apple Health only to run a workout session so the clicks keep playing when you lower your wrist. It does not read or save any health data.</li>
-    <li>The app uses Google services to show ads (AdMob), measure how the app is used (Google Analytics for Firebase), report crashes (Firebase Crashlytics), and measure app performance (Firebase Performance Monitoring).</li>
+    <li>The app uses Google services to show ads (AdMob), measure how the app is used (Google Analytics for Firebase), report crashes (Firebase Crashlytics), measure app performance (Firebase Performance Monitoring), and fetch app settings (Firebase Remote Config).</li>
     <li>Ads are personalized only if you allow it. You can say no to personalized ads and the app works the same.</li>
   </ul>
 </div>
@@ -35,11 +35,11 @@
 <h3>Apple Health (Apple Watch only)</h3>
 <p>On Apple Watch, a third-party app can keep playing sound after you lower your wrist only while it runs a workout session. So the first time you start the metronome on the watch, it asks for permission to share workouts with Apple Health, and while the metronome plays it runs a running workout session. The app does not save that workout or any other data to Apple Health, does not read any health data such as heart rate, and does not send any health data anywhere. If you don't allow it, the metronome still works, but the watch may stop the clicks when you lower your wrist. You can change this any time in the Health app on your iPhone: tap your profile picture, then Apps under Privacy.</p>
 
-<h3>Step sensor (Motion &amp; Fitness, iPhone and Apple Watch)</h3>
-<p>While the metronome plays, the app reads your current cadence from the device's step sensor (Apple Core Motion) and shows it next to your target. The first time, iOS asks for Motion &amp; Fitness permission. The app uses the readings to calculate cadence summaries and discards the individual readings. When the metronome stops, you can revisit the run in iPhone Run History if cadence was measured for at least 30 seconds. Two cadence statistics, the average and the share of measured time within 3 steps per minute of the target, are sent with the run's usage statistics (see section 2). If you decline permission, the metronome still works and cadence measurements are unavailable. You can change the permission in iOS Settings &gt; Privacy &amp; Security &gt; Motion &amp; Fitness. The Android app does not use the step sensor.</p>
+<h3>Step sensor (Motion &amp; Fitness on iPhone and Apple Watch, Physical activity on Android)</h3>
+<p>While the metronome plays, the app reads your current cadence from the device's step sensor (Apple Core Motion, or the Android step detector) and shows it next to your target. The first time, iOS asks for Motion &amp; Fitness permission, and Android asks for Physical activity permission. The app uses the readings to calculate cadence summaries and discards the individual readings. When the metronome stops, you can revisit the run in Run History on iPhone or Android if cadence was measured for at least 30 seconds. Two cadence statistics, the average and the share of measured time within 3 steps per minute of the target, are sent with the run's usage statistics (see section 2). If you decline permission, the metronome still works and cadence measurements are unavailable. You can change the permission in iOS Settings &gt; Privacy &amp; Security &gt; Motion &amp; Fitness, or on Android in Settings &gt; Apps &gt; PaceTick &gt; Permissions &gt; Physical activity.</p>
 
-<p>On iPhone, Run History stores the start time, metronome playback time and measured time, target and average cadence, and the percentages below, within, and above the target. Starting with version 1.1.6, the app also stores average measured and target cadence for short intervals to draw a chart. Apple Watch keeps completed runs on the watch until the paired iPhone confirms that it has saved them. Apple’s WatchConnectivity framework transfers the records directly between the paired devices. PaceTick keeps the full history and chart data on your devices. It is included in Apple’s iPhone device backup if you use that feature. A restored backup can bring the history to a new iPhone.</p>
-<p>You can delete individual runs in Run History and export the run summaries as a CSV file. When you share a CSV file, you choose where to send or save it through the iPhone share sheet.</p>
+<p>On iPhone and Android, Run History stores the start time, metronome playback time and measured time, target and average cadence, and the percentages below, within, and above the target. Starting with version 1.1.6 on iPhone and 1.1.7 on Android, the app also stores average measured and target cadence for short intervals to draw a chart. Apple Watch keeps completed runs on the watch until the paired iPhone confirms that it has saved them. Apple’s WatchConnectivity framework transfers the records directly between the paired devices. PaceTick keeps the full history and chart data on your devices. It is included in Apple’s iPhone device backup if you use that feature, and on Android in Google backup (if it is on) and when you copy data to a new device. A restored backup can bring the history to a new phone.</p>
+<p>You can delete individual runs in Run History and export the run summaries as a CSV file. When you share a CSV file, you choose where to send or save it through the iPhone or Android share sheet.</p>
 
 <h2>2. Data collected by Google services in the app</h2>
 <p>The iPhone and Android apps include software from Google LLC (the Apple Watch app does not). When you use them with an internet connection, these services collect the data below and send it to Google's servers. The Apple Watch app sends a record of which controls you used and how long the metronome played to your iPhone through WatchConnectivity, and the iPhone app passes it on to Google Analytics for Firebase as usage events.</p>
@@ -54,7 +54,7 @@
     </tr>
     <tr>
       <td>Google Analytics for Firebase<br>(usage statistics)</td>
-      <td>App instance ID, app usage events (for example, app opens, screens used, which buttons and controls you use in the app and on Apple Watch, and actions run from Siri, Shortcuts, Control Center or Home Screen quick actions, with the cadence or preset involved, how long each metronome session lasted, and, if you allow the step sensor on iPhone or Apple Watch, that session's average measured cadence and share of time on the target cadence), device model, OS version, language, approximate location (country/region, from IP address), advertising identifier (on iPhone, only if you allow tracking)</td>
+      <td>App instance ID, app usage events (for example, app opens, screens used, which buttons and controls you use in the app and on Apple Watch, and actions run from Siri, Shortcuts, Control Center or Home Screen quick actions, or from Android app shortcuts, the Quick Settings tile or the playback notification, with the cadence or preset involved, how long each metronome session lasted, and, if you allow the step sensor, that session's average measured cadence and share of time on the target cadence), device model, OS version, language, approximate location (country/region, from IP address), advertising identifier (on iPhone, only if you allow tracking)</td>
       <td>Understand how the app is used so we can improve it</td>
     </tr>
     <tr>
@@ -66,6 +66,11 @@
       <td>Firebase Performance Monitoring<br>(app performance)</td>
       <td>Performance measurements (for example, app start time and screen rendering), device model, OS version, country, a Firebase installation ID</td>
       <td>Find and fix slow or unresponsive parts of the app</td>
+    </tr>
+    <tr>
+      <td>Firebase Remote Config<br>(app settings)</td>
+      <td>A Firebase installation ID, app version, OS version, language, country, time zone</td>
+      <td>Adjust app settings such as ad rules (whether to show an ad after a run, the minimum run time, and the time between ads) without an app update</td>
     </tr>
   </tbody>
 </table>
@@ -81,7 +86,7 @@
 </ul>
 
 <h2>4. How long data is kept</h2>
-<p>Data on your device is kept until you delete the app. Data collected by Google is kept according to Google's settings for each service: usage data linked to an app instance in Google Analytics is kept for 2 months, and Crashlytics crash reports are kept for 90 days. Performance Monitoring and AdMob data are kept as described in Google's policies.</p>
+<p>Data on your device is kept until you delete the app. Data collected by Google is kept according to Google's settings for each service: usage data linked to an app instance in Google Analytics is kept for 2 months, and Crashlytics crash reports are kept for 90 days. Performance Monitoring, Remote Config request and AdMob data are kept as described in Google's policies.</p>
 
 <h2>5. International transfer</h2>
 <p>Google may process the data in section 2 in the United States and other countries where Google operates. Google uses safeguards such as standard contractual clauses for these transfers.</p>
